@@ -1,0 +1,21 @@
+{
+  "name": "licea_",
+  "version": "1.0.0",
+  "description": "[![Node.js](https://img.shields.io/badge/Node.js-18%2B-green.svg)](https://nodejs.org/)\r [![React](https://img.shields.io/badge/React-18-blue.svg)](https://reactjs.org/)\r [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)\r [![MySQL](https://img.shields.io/badge/MySQL-8.0-orange.svg)](https://mysql.com/)\r [![Ollama](https://img.shields.io/badge/Ollama-AI-purple.svg)](https://ollama.ai/)\r [![Estado](https://img.shields.io/badge/Estado-90%25%20Funcional-brightgreen.svg)](#)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andreinf/LICEA_.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/andreinf/LICEA_/issues"
+  },
+  "homepage": "https://github.com/andreinf/LICEA_#readme"
+}
